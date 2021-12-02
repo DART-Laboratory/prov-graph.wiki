@@ -1,4 +1,4 @@
-
+'''
 // configuration
 
 //elastic search index corresponding to a particular label
@@ -71,3 +71,4 @@ const use_curved_edges = false;
 // system files (if you want to exclude them out)
 
 const system_files=["so","lib","null","Not Found"]
+'''
